@@ -26,7 +26,7 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 
 .top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-block:18px}
 .top b{font-weight:700}
-.top nav{display:flex;gap:24px}
+.top nav{display:flex;flex-wrap:wrap;gap:0 24px}
 .top a{display:inline-block;padding-block:8px}
 
 .intro{padding-block:clamp(40px,7vw,96px) clamp(48px,7vw,96px)}

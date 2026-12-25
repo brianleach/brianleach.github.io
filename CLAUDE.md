@@ -9,5 +9,5 @@ Static homepage served by GitHub Pages from the root of `main`. No build step, n
   - airchart totals and the March 9, 1984 chart: `docs/data/` in the airchart repo.
 - State what is early or unproven. Do not round up.
 - Each featured project keeps the colours and type of its own site. Everything around them stays plain.
-- No em dashes in copy.
+- No em dashes in copy, and no "built with AI" lines.
 - Check 390px and 1360px widths, light and dark, before pushing.
